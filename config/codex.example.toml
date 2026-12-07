@@ -1,0 +1,7 @@
+# Allowlisted local configuration snapshot: 7 December 2026.
+# These settings do not identify the model used in every session.
+# Select a model available to your own account/environment before adopting this.
+# Merge deliberately; do not replace an existing configuration with this file.
+model = "gpt-6.1-sol"
+model_reasoning_effort = "medium"
+personality = "pragmatic"

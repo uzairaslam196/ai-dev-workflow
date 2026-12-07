@@ -1,0 +1,4 @@
+interface:
+  display_name: "Target User Research"
+  short_description: "Find and validate the right early users"
+  default_prompt: "Use $target-user-research to identify and research the best target users for my product idea."

@@ -1,5 +1,15 @@
 # How I use it day to day
 
+## Recurring work between chats
+
+I use Codex and also Amp with a local runner. I am finding Amp increasingly personalized over time. Persistent context is useful because I return to ongoing projects and related ideas rather than starting each task from scratch.
+
+My `my_docs` routine reviews accessible conversation history in incremental batches, turns useful information into notes, improves existing documents, and maintains connections between ideas. The agent built a Mac app, Knowledge Observatory, so I can search, read, and explore those connections. I can read two linked notes side by side instead of hunting through old chats.
+
+I also use scheduled discovery for relevant people, small businesses, and job opportunities. The useful output is material I can review and act on: a qualified shortlist, a source-backed opportunity, or a clearer next step. Scheduling a search does not establish that a lead replied, a business will pay, or a job application was submitted.
+
+The [knowledge and schedules example](../examples/knowledge-and-schedules.md) explains this part of my setup and its current verification limits.
+
 ## Understanding a codebase
 
 I use the agent to trace a complete path through the code: where a request enters, who owns its state, what calls the model or integration, where the result is stored, and how it reaches the browser. I ask questions about responsibility and failure behavior before deciding to add another abstraction.

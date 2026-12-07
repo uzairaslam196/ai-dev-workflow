@@ -20,6 +20,9 @@ A broader filesystem inventory also found checkouts outside the app's project li
 | Launch example | Clariex launch discussion, the committed change, access-gate tests, architecture guidance, and historical release record. |
 | Public contribution | GitHub PR #958 metadata, changed-file list, and selected contribution history. Merge status was checked on the preparation date. |
 | Other recurring practices | Selected portal, portfolio, product-research, and application-development histories and project instructions. |
+| Amp with a local runner | Uzair's direct description of his usage and experience; the local Amp executable and runner installation were present. No claims about internal memory or model training were inferred. |
+| Daily knowledge workflow and Mac app | The curator's configured instructions, current coverage state, the Knowledge Observatory README, installed app presence, and selected project history. |
+| Recurring discovery | Uzair's description of people, small-business, and job-opportunity schedules; inspected Codex manifests confirmed active knowledge-curation and business-discovery schedules. |
 
 ## Export choices
 
@@ -37,3 +40,6 @@ The included code fragments illustrate naming and style; they are not standalone
 - A public PR's merge status is independently inspectable. Private examples rely on the author's summarized records and are labeled accordingly.
 - A configured model, enabled feature, installed skill, or MCP server does not establish use in every task.
 - This export does not synchronize the installed private setup, and it includes no measurements of productivity gains.
+- The knowledge curator's current baseline is still in progress. Its intended source scope is broader than the content already reviewed; an inventory or configured source does not establish complete ingestion.
+- The Mac viewer reads a generated local knowledge index. The curation workflow can also use connected sources and model services; local history files and a local runner do not establish fully offline processing.
+- People and job-opportunity schedules are user-reported here. Their timing and latest execution results were not independently audited, and no schedules were changed for this export.

@@ -6,6 +6,8 @@ Snapshot: **7 December 2026**.
 
 Codex is my default coding agent. I use the desktop app with project chats, repository access, terminal commands, skills, connected tools, and browser/computer interaction when the task needs it.
 
+I also use **Amp with a local runner**, and I am finding it increasingly personalized over time. That is my experience of using the setup; I am not claiming a particular memory implementation or model-training mechanism. A local runner describes where work executes, not a claim that every model request runs offline.
+
 The allowlisted top-level values read from my local configuration were:
 
 ```toml
@@ -37,6 +39,16 @@ Project context can include:
 
 Historical context is a starting point. I ask the agent to inspect current source before treating an old result as current behavior.
 
+My **`my_docs`** project makes this concrete. A daily curator reviews accessible histories incrementally, extracts durable knowledge, improves notes, and maintains relationships between ideas. **Knowledge Observatory**, the Mac app built for this project, gives me Workbench, Library, and Connections views plus side-by-side reading. Markdown remains the source of truth. See [the worked example](../examples/knowledge-and-schedules.md).
+
+## Recurring work
+
+I also use schedules for finding relevant people, exploring small businesses, and surfacing job opportunities. They extend my use of agents beyond an interactive coding session: I can return to a shortlist or a maintained knowledge base rather than repeat the same investigation manually.
+
+The inspected Codex configuration includes an active daily knowledge-curation schedule and an active small-business discovery schedule. The business schedule currently runs more frequently than daily. People and job-opportunity schedules are part of my reported setup; this export does not assert that every schedule is managed by Codex or was independently verified here.
+
+Research results, drafts, contacts, and successful outcomes remain distinct. This repository describes the routines; it does not publish private leads or grant new permission to contact anyone.
+
 ## Skills
 
 I have custom skills for implementation, review, verification, research, personal planning, and product discovery. Ten portable ones are included in [the skills catalog](../skills/README.md).
@@ -50,6 +62,7 @@ There are also project-owned skills. For example, the food-delivery repository h
 | Shell, Git, `rg`, Mix | Inspect code, work with diffs, run focused checks and project checks. | Commands depend on the repository. |
 | GitHub CLI / connected GitHub tools | Inspect issues and PRs; publish when authorized. | Personal and company identities need to stay separate. |
 | Browser / computer use | Inspect layouts and exercise customer/staff journeys. | A successful HTTP response alone does not prove the UI works. |
+| Amp local runner | Run another coding-agent workflow on my laptop. | Included from my stated usage and the local runner installation; internal personalization mechanics are not asserted. |
 | Direct web search | Research current documentation, markets, and alternatives. | My preferred default for web research. |
 | Treg | Paid external-data and media capabilities when explicitly requested. | Optional; installed availability is not permission to incur costs. |
 | 1Password tooling | Manage environment-secret workflows when needed. | No values or account configuration are exported here. |

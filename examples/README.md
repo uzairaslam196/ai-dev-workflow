@@ -2,6 +2,8 @@
 
 These examples explain how I work with the agent and what changed as a result. The first three summarize private project records. The fourth links to public code. Historical checks were not rerun when preparing this repository.
 
+For an example that connects daily conversations to a tool I use, start with [my knowledge workflow, Mac app, and recurring discovery schedules](knowledge-and-schedules.md).
+
 ## 1. Streaming chat: make the action and ownership clear
 
 **Context:** a Phoenix Channel forwards commands to a conversation owner, which asks Jido to generate a reply and later persists the outcome through a database context.
